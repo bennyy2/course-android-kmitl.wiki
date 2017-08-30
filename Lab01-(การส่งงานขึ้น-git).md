@@ -1,5 +1,3 @@
-Welcome to the course-android-kmitl wiki!
-
 ### How to commit an assignment by using github.
 - git clone <url>
 - git add .
